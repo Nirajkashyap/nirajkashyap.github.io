@@ -243,15 +243,20 @@ Currenlty learning Finite State Machine.
   *March 2022 – Present · Pune*
 
   Domain Experience: Tele-Communication \
-  Applications: AskTelstra, OnePlace \
+  Applications: Telstra Connect, AskTelstra, OnePlace \
   Role: Agile – Senior Software Engineer
 
-  **AskTelstra** *(August 2024 – Present)* \
+  **Telstra Connect** *(June 2026 – Present)* \
+  Self-service portal for Telstra's business and enterprise customers to view bills, payments and quotes, track network performance, log and follow incidents, order devices, and manage services, mobility plans and user access in one place.
+
+  - Working on generative AI features.
+
+  **AskTelstra** *(August 2024 – June 2026)* \
   Internal generative AI assistant used by 15,000+ frontline agents to find up-to-date information and answer customers quickly on calls and chat.
 
-  - Work across the full stack of a production retrieval-augmented generation (RAG) application.
-  - Develop the React interface, FastAPI endpoints and LangGraph flows, along with document retrieval and indexing.
-  - Also work on login, the admin portal, testing and deployment.
+  - Worked across the full stack of a production retrieval-augmented generation (RAG) application.
+  - Developed the React interface, FastAPI endpoints, LangGraph flows, and document retrieval and indexing.
+  - Also worked on login, the admin portal, testing and deployment.
 
   *Stack:* Python · FastAPI · LangChain · LangGraph · React · Azure
 

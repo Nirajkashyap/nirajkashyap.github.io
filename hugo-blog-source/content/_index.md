@@ -2,7 +2,7 @@
 title: "Niraj Kashyap"
 layout: landing
 heroTitle: "Niraj Kashyap"
-heroSubtitle: "FullStack JavaScript Developer — 10+ years building large-scale distributed systems, micro frontends, and workflow automation"
+heroSubtitle: "Senior Software Engineer — 12+ years across telecom, fin-tech and ed-tech, working on generative AI, distributed systems and durable workflows"
 githubUser: "Nirajkashyap"
 primaryCTA:
   label: "GitHub"
@@ -35,22 +35,51 @@ workExperience:
 skills:
   - JavaScript
   - TypeScript
-  - React
-  - Angular / AngularJS
-  - Node.js
-  - NestJS
-  - RxJS
-  - XState (FSM)
-  - Redux / NgRx
-  - Micro Frontend
+  - SQL (PL/pgSQL)
+  - Python
+  - Retrieval-augmented generation (RAG)
+  - LangChain
+  - LangGraph
+  - Durable execution
+  - Finite state machines
+  - Workflow orchestration
+  - Event-driven systems
   - Microservices
-  - Nx Monorepo
-  - Kubernetes
-  - AWS
-  - Docker
-  - PostgreSQL
-  - MongoDB
+  - Micro front ends
+  - Monorepos
+  - Python FastAPI
+  - Node.js
+  - Deno
+  - Hono
+  - Express
+  - NestJS
+  - React
+  - Redux
+  - RxJS
+  - TanStack Query
+  - Vite
+  - Angular
+  - Adobe Experience Manager (AEM)
+  - PostgreSQL (PGMQ, pg_cron)
+  - Supabase
+  - Drizzle ORM
+  - gRPC
+  - Protocol Buffers
+  - OpenAPI
+  - Apigee
+  - AWS API Gateway
   - Redis
+  - MongoDB
+  - DynamoDB
+  - AWS
+  - Azure
+  - GCP
+  - Kubernetes
+  - Docker
+  - GitHub Actions
+  - GitLab
+  - Jenkins
+  - Bamboo
 certifications:
   - name: "AWS Certified Solutions Architect - Associate"
   - name: "Certified Kubernetes Administrator (CKA)"
@@ -61,8 +90,9 @@ contact:
 
 <h1 align="center">Hi 👋, I'm Niraj Kashyap</h1>
 <div>&nbsp;</div>
-I am a software engineer passionate about building large-scale distributed systems.
-Currenlty learning Finite State Machine.
+I'm a senior software engineer in Pune with 12+ years across telecom, fin-tech and ed-tech. At Telstra, I work on generative AI features for Telstra Connect, the self-service portal for business customers.
+
+Outside work, I'm building [pgfsm](https://github.com/pgfsm/fsm), an open-source state machine engine that runs inside PostgreSQL. Workflows keep their place through crashes and restarts, and their workers can be written in TypeScript, Python, Rust or Go.
 
 ### Social Links
 
@@ -126,7 +156,7 @@ Currenlty learning Finite State Machine.
 
   ---
 
-  **[fsm](https://github.com/Nirajkashyap/fsm)**
+  **[pgfsm](https://github.com/pgfsm/fsm)**
   PostgreSQL-native Finite State Machine engine written in PLpgSQL. Persists state transitions directly in the database — durable execution without an external orchestrator.
 
   ---
@@ -164,77 +194,49 @@ Currenlty learning Finite State Machine.
 
   **Domain**
 
-  Fintech \
-  Telecommunication \
-  EduTech \
-  Streaming 
-
-  ---
-  
-  **Technical Domain**
-  
-  Workflow Orchestration \
-  Event Driven \
-  Micro Service \
-  Micro FrontEnd \
-  Mono repo \
-  MBaaS ( Mobile Backend as Service ) \
-  API Management \
-  Web Technologies
+  Telecom · Fin-tech · Ed-tech · Streaming
 
   ---
 
-  **Front-end**
+  **Languages**
 
-  **Language** \
-  JavaScript · TypeScript \
-  **Framework** \
-  React · Angular · AngularJS \
-  **State magement**  
-  Flux · Redux · NgRx · XState (FSM) \
-  **Scaffolding** \
-  Yeoman · CRA · Angular CLI \
-  **Bundler:** \
-  RequireJS · Webpack · Rollup \
-  **Testing:**  
-  Jest · Protractor \
-  **Other libs:** \
-  D3.js · IntroJS · JsPlumb · jQuery
+  JavaScript · TypeScript · SQL (PL/pgSQL) · Python
 
   ---
 
-  **Back-end**
+  **Generative AI**
 
-  NodeJS · Express · NestJS
-
-  ---
-
-  **Cloud**
-
-  AWS · GCP · Kubernetes \
-  Docker · Serverless \
-  Pivotal Cloud Foundry
-
-  *API Gateway:* APIGEE · AWS
+  Retrieval-augmented generation (RAG) · LangChain · LangGraph
 
   ---
 
-  **DevOps**
+  **Architecture**
 
-  Jenkins · Bamboo · GitHub \
-  GitLab · TravisCI · CircleCI
-
-  *Scaffolding:* JHipster · MEAN
+  Durable execution · Finite state machines · Workflow orchestration · Event-driven systems · Microservices · Micro front ends · Monorepos
 
   ---
 
-  **Database**
+  **Back end**
 
-  *NoSQL:* MongoDB · Cassandra · Parse \
-  *SQL:* MySQL \
-  *In-Memory:* Redis
+  Python FastAPI · Node.js · Deno · Hono · Express · NestJS
 
+  ---
 
+  **Front end**
+
+  React · Redux · RxJS · TanStack Query · Vite · Angular · Adobe Experience Manager (AEM)
+
+  ---
+
+  **APIs & data**
+
+  PostgreSQL (PGMQ, pg_cron) · Supabase · Drizzle ORM · gRPC · Protocol Buffers · OpenAPI · Apigee · AWS API Gateway · Redis · MongoDB · DynamoDB
+
+  ---
+
+  **Cloud & DevOps**
+
+  AWS · Azure · GCP · Kubernetes · Docker · GitHub Actions · GitLab · Jenkins · Bamboo
 
 
 - ## Experience

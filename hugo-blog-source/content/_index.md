@@ -155,7 +155,10 @@ Currenlty learning Finite State Machine.
 - ### Certifications 
 
   [AWS Certified Solutions Architect – Associate](https://aws.amazon.com/certification/certified-solutions-architect-associate/) \
-  [Certified Kubernetes Administrator](https://www.cncf.io/certification/cka/)
+  *Feb 2019 – Feb 2022 (expired)*
+
+  [Certified Kubernetes Administrator](https://www.cncf.io/certification/cka/) \
+  *Jun 2021 – Jun 2024 (expired)*
 
   ---
 
@@ -240,8 +243,24 @@ Currenlty learning Finite State Machine.
   *March 2022 – Present · Pune*
 
   Domain Experience: Tele-Communication \
-  Applications: AskTelstra, Oneplace  \
+  Applications: AskTelstra, OnePlace \
   Role: Agile – Senior Software Engineer
+
+  **AskTelstra** *(August 2024 – Present)* \
+  Internal generative AI assistant used by 15,000+ frontline agents to find up-to-date information and answer customers quickly on calls and chat.
+
+  - Work across the full stack of a production retrieval-augmented generation (RAG) application.
+  - Develop the React interface, FastAPI endpoints and LangGraph flows, along with document retrieval and indexing.
+  - Also work on login, the admin portal, testing and deployment.
+
+  *Stack:* Python · FastAPI · LangChain · LangGraph · React · Azure
+
+  **OnePlace** *(April 2022 – August 2024)* \
+  Content platform built on Adobe Experience Manager (AEM).
+
+  - Led the AEM and React integration project, with Java microservices on Kubernetes as the back end.
+
+  *Stack:* AEM · React · Java · Kubernetes
 
   ---
 
